@@ -1951,13 +1951,18 @@ fn format_scalar_in(
             )
         },
         | NumKind::Sym(term) => {
+            let (shown, shown_unit) =
+                match unit.and_then(|u| sym_in_display_unit(term.as_ref(), u).map(|t| (t, u))) {
+                    | Some((converted, u)) => (converted, Some(u)),
+                    | None => ((**term).clone(), None),
+                };
             (
                 if repr {
-                    term.to_string_repr()
+                    shown.to_string_repr()
                 } else {
-                    term.to_string()
+                    shown.to_string()
                 },
-                unit,
+                shown_unit,
             )
         },
     };
@@ -1967,6 +1972,47 @@ fn format_scalar_in(
     } else {
         format!("{text} {suffix}")
     }
+}
+
+fn scale_to_term(scale: &aevia_dim::Scale) -> Term {
+    if scale.pi == 0 {
+        Term::Num(scale.rat.clone())
+    } else {
+        let pi_pow = Term::pow(
+            Term::Sym("pi".to_string()),
+            BigRational::from_integer(num_bigint::BigInt::from(scale.pi)),
+        );
+        Term::mul(Term::Num(scale.rat.clone()), pi_pow)
+    }
+}
+
+#[allow(
+    clippy::single_call_fn,
+    reason = "isolates symbolic display-unit conversion (including pi-bearing angle scales)"
+)]
+fn sym_in_display_unit(
+    term: &Term,
+    unit: &UnitDef,
+) -> Option<Term> {
+    if unit.scale.rat.is_zero() || unit.scale.rat.denom().is_zero() {
+        return None;
+    }
+    let shifted = match &unit.offset {
+        | Some(offset) => Term::sub(term.clone(), scale_to_term(offset)),
+        | None => term.clone(),
+    };
+    let inv_rat = unit.scale.rat.recip();
+    let inv_scale = if unit.scale.pi == 0 {
+        Term::Num(inv_rat)
+    } else {
+        let neg_pi = unit.scale.pi.checked_neg()?;
+        let pi_pow = Term::pow(
+            Term::Sym("pi".to_string()),
+            BigRational::from_integer(num_bigint::BigInt::from(neg_pi)),
+        );
+        Term::mul(Term::Num(inv_rat), pi_pow)
+    };
+    Some(Term::mul(shifted, inv_scale))
 }
 
 /// A coherent `Float` expressed in a display unit. Choose the shorter of IEEE
@@ -2005,7 +2051,13 @@ fn rational_in_display_unit(
     use num_traits::CheckedSub;
 
     let scale = &unit.scale;
-    if scale.pi != 0 || scale.rat.denom().is_zero() || value.denom().is_zero() {
+    if scale.rat.denom().is_zero() || value.denom().is_zero() {
+        return None;
+    }
+    if value.is_zero() && unit.offset.is_none() && !scale.rat.is_zero() {
+        return Some(BigRational::zero());
+    }
+    if scale.pi != 0 {
         return None;
     }
     match &unit.offset {
@@ -2025,6 +2077,20 @@ fn display_exact<'a>(
     repr: bool,
 ) -> (String, Option<&'a UnitDef>) {
     let shown = unit.and_then(|unit| rational_in_display_unit(value, unit));
+    if let Some(u) = unit
+        && shown.is_none()
+        && u.scale.pi != 0
+    {
+        let converted = float_in_display_unit(aevia_dim::rat::to_f64(value), u);
+        if converted.is_finite() {
+            let text = if repr {
+                format_float_repr(converted)
+            } else {
+                format_float(converted)
+            };
+            return (text, Some(u));
+        }
+    }
     let shown_unit = unit.filter(|_| shown.is_some());
     let coefficient = shown.as_ref().unwrap_or(value);
     let text = if repr {
