@@ -70,20 +70,26 @@ fn a_declared_module_name_must_match_its_import_path() {
         "import Widgets\n\nfn main(): IO Unit = println(\"{Widgets.n}\")\n",
     );
     let program = driver::load(&entry);
-    assert!(
-        program
-            .diagnostics
-            .items
-            .iter()
-            .any(|item| item.code == "E0601"),
-        "a name/path mismatch is E0601, found {:?}",
-        program
-            .diagnostics
-            .items
-            .iter()
-            .map(|item| (&item.code, &item.message))
-            .collect::<Vec<_>>()
-    );
+    let e0601 = program
+        .diagnostics
+        .items
+        .iter()
+        .find(|item| item.code == "E0601")
+        .unwrap_or_else(|| {
+            panic!(
+                "a name/path mismatch is E0601, found {:?}",
+                program
+                    .diagnostics
+                    .items
+                    .iter()
+                    .map(|item| (&item.code, &item.message))
+                    .collect::<Vec<_>>()
+            )
+        });
+    assert_ne!(e0601.span, aevia_syntax::Span::default());
+    assert!(e0601.span.end > e0601.span.start);
+    let rendered = e0601.render(&program.sources);
+    assert!(rendered.contains("main.aev:1:"), "{rendered}");
 
     // A matching declaration loads clean.
     let scratch = Scratch::new("e0601-ok");
@@ -212,7 +218,16 @@ fn an_import_cycle_is_reported() {
         .iter()
         .map(|item| item.code.as_str())
         .collect();
-    assert!(codes.contains(&"E0602"), "unexpected codes: {codes:?}");
+    let e0602 = program
+        .diagnostics
+        .items
+        .iter()
+        .find(|item| item.code == "E0602")
+        .unwrap_or_else(|| panic!("unexpected codes: {codes:?}"));
+    assert_ne!(e0602.span, aevia_syntax::Span::default());
+    assert!(e0602.span.end > e0602.span.start);
+    let rendered = e0602.render(&program.sources);
+    assert!(rendered.contains("Two.aev:2:"), "{rendered}");
 }
 
 #[test]

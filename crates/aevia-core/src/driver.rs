@@ -1326,7 +1326,7 @@ impl Loader {
         path: &Path,
     ) -> Option<ModuleKey> {
         self.watch(path);
-        self.load_file(&self.entry_context(path), &[])
+        self.load_file(&self.entry_context(path), &[], Span::default())
     }
 
     #[expect(
@@ -1337,6 +1337,7 @@ impl Loader {
         &mut self,
         context: &ResolvedModule,
         expected: &[String],
+        import_span: Span,
     ) -> Option<ModuleKey> {
         let canonical = if self.stdlib.contains_key(&context.path)
             || self.kernel_modules.contains_key(&context.path)
@@ -1366,7 +1367,7 @@ impl Loader {
                         parsed.path.join("."),
                         expected.join(".")
                     ),
-                    Span::default(),
+                    import_span,
                 ));
             }
             return Some(canonical);
@@ -1378,7 +1379,7 @@ impl Loader {
                 Diagnostic::error(
                     "E0602",
                     format!("import cycle: {}", cycle.join(" -> ")),
-                    Span::default(),
+                    import_span,
                 )
                 .with_note("a module cannot depend on itself, directly or through another"),
             );
@@ -1525,7 +1526,7 @@ impl Loader {
                         path.join("."),
                         expected.join(".")
                     ),
-                    Span::default(),
+                    import_span,
                 )
                 .with_note("the declared `module` name and the import path must agree"),
             );
@@ -1662,7 +1663,7 @@ impl Loader {
             self.context_roots
                 .entry(target_key.clone())
                 .or_insert(import_roots);
-            let resolved = self.load_file(&target, import_path).or_else(|| {
+            let resolved = self.load_file(&target, import_path, decl.span).or_else(|| {
                 // Keep a failed lexical dependency edge so only its importers
                 // are stage-blocked; independent modules remain checkable.
                 (self.skip_malformed_checks
