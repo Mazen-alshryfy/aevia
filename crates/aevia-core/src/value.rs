@@ -1974,18 +1974,6 @@ fn format_scalar_in(
     }
 }
 
-fn scale_to_term(scale: &aevia_dim::Scale) -> Term {
-    if scale.pi == 0 {
-        Term::Num(scale.rat.clone())
-    } else {
-        let pi_pow = Term::pow(
-            Term::Sym("pi".to_string()),
-            BigRational::from_integer(num_bigint::BigInt::from(scale.pi)),
-        );
-        Term::mul(Term::Num(scale.rat.clone()), pi_pow)
-    }
-}
-
 #[allow(
     clippy::single_call_fn,
     reason = "isolates symbolic display-unit conversion (including pi-bearing angle scales)"
@@ -1998,7 +1986,18 @@ fn sym_in_display_unit(
         return None;
     }
     let shifted = match &unit.offset {
-        | Some(offset) => Term::sub(term.clone(), scale_to_term(offset)),
+        | Some(offset) => {
+            let offset_term = if offset.pi == 0 {
+                Term::Num(offset.rat.clone())
+            } else {
+                let pi_pow = Term::pow(
+                    Term::Sym("pi".to_string()),
+                    BigRational::from_integer(num_bigint::BigInt::from(offset.pi)),
+                );
+                Term::mul(Term::Num(offset.rat.clone()), pi_pow)
+            };
+            Term::sub(term.clone(), offset_term)
+        },
         | None => term.clone(),
     };
     let inv_rat = unit.scale.rat.recip();
