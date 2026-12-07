@@ -2862,3 +2862,30 @@ fn unit_exponentiation_checks_literal_exponents_and_rejects_dynamic() {
     expect_ok("let a: Unit[L^2] = m^2\nlet b: Unit[1/T] = s^-1\nlet c: Unit[L^(1/2)] = m^(1/2)\n");
     expect_error("fn f(n: Int) = m^n\n", "E0302");
 }
+
+#[test]
+fn sqrt_and_cbrt_require_real_or_float_and_reject_int() {
+    let source = r#"let r_sqrt = sqrt(2)
+let r_cbrt = cbrt(2)
+let f_sqrt = sqrt(2.0)
+let f_cbrt = cbrt(2.0)
+let l_sqrt = sqrt(4 m^2)
+let l_cbrt = cbrt(8 m^3)
+"#;
+    let module = expect_ok(source);
+    let one = aevia_dim::Dim::one();
+    let length = aevia_dim::Dim::base("Length");
+    assert_eq!(scheme_of(&module, "r_sqrt").ty, Type::real(one.clone()));
+    assert_eq!(scheme_of(&module, "r_cbrt").ty, Type::real(one.clone()));
+    assert_eq!(scheme_of(&module, "f_sqrt").ty, Type::float(one.clone()));
+    assert_eq!(scheme_of(&module, "f_cbrt").ty, Type::float(one));
+    assert_eq!(scheme_of(&module, "l_sqrt").ty, Type::real(length.clone()));
+    assert_eq!(scheme_of(&module, "l_cbrt").ty, Type::real(length));
+
+    expect_error("let n: Int = sqrt(2)\n", "E0302");
+    expect_error("let n: Int = cbrt(2)\n", "E0302");
+    expect_error("fn f(n: Int) = sqrt(n)\n", "E0302");
+    expect_error("fn f(n: Int) = cbrt(n)\n", "E0302");
+    expect_error("let c: Complex = sqrt(2)\n", "E0302");
+    expect_error("fn fd(x: Dyn<Int>) = sqrt(x)\n", "E0302");
+}

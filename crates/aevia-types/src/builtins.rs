@@ -30,6 +30,9 @@ use crate::adt::Adt;
 use crate::adt::{
     self,
 };
+use crate::representation::NumericConstraint;
+use crate::representation::RepDomain;
+use crate::representation::RepRelation;
 use crate::ty::Constraint;
 use crate::ty::Rep;
 use crate::ty::Row;
@@ -77,6 +80,20 @@ fn scheme(
     #[cfg(test)]
     assert_fully_quantified(&scheme);
     scheme
+}
+
+fn scheme_real_or_float(
+    vars: u32,
+    dims: u32,
+    rows: u32,
+    ty: Type,
+) -> Scheme {
+    let mut built = scheme(vars, dims, rows, ty);
+    built.numeric.push(NumericConstraint::Relation(RepRelation::Domain {
+        rep: rep_var(0),
+        allowed: RepDomain::from_reps([Rep::Real, Rep::Float]),
+    }));
+    built
 }
 
 /// Test-only: every free type/representation, dimension and row variable of a
@@ -904,7 +921,7 @@ fn base_schemes(name: &str) -> Option<Vec<Scheme>> {
         // ----- elementary functions --------------------------------------
         | "sqrt" => {
             vec![
-                scheme(
+                scheme_real_or_float(
                     1,
                     1,
                     0,
@@ -914,7 +931,7 @@ fn base_schemes(name: &str) -> Option<Vec<Scheme>> {
                     ),
                 ),
                 // §4.9.3: `sqrt : Dyn<ρ> -> Dyn<ρ>` halves the runtime exponent.
-                scheme(
+                scheme_real_or_float(
                     1,
                     0,
                     0,
@@ -1011,7 +1028,7 @@ fn base_schemes(name: &str) -> Option<Vec<Scheme>> {
             )]
         },
         | "cbrt" => {
-            vec![scheme(
+            vec![scheme_real_or_float(
                 1,
                 1,
                 0,

@@ -764,3 +764,44 @@ let smaller = min(3, 5)
     };
     assert_eq!(smaller.to_f64().expect("float"), 3.0);
 }
+
+#[test]
+fn sqrt_and_cbrt_real_and_float_work_on_ast_and_ir() {
+    let source = r#"fn main(): IO Unit = do
+    println(repr(sqrt(2)))
+    println(repr(sqrt(4)))
+    println(repr(sqrt(2.0)))
+    println(repr(cbrt(2)))
+    println(repr(cbrt(8)))
+    println(repr(sqrt(2) * sqrt(2)))
+    println(decide(sqrt(2) == sqrt(2)))
+"#;
+    let compilation = aevia_core::compile("sqrt_cbrt.aev", source);
+    assert!(
+        !compilation.diagnostics.has_errors(),
+        "unexpected diagnostics: {:?}",
+        compilation.diagnostics.items
+    );
+    let module = compilation.module.as_ref().expect("parsed");
+    for mode in [aevia_core::Mode::Ast, aevia_core::Mode::Ir] {
+        let mut interp = Interp::new(&compilation.checked)
+            .with_buffer()
+            .with_mode(mode);
+        interp.load(module);
+        interp.run_main().expect("main runs");
+        let lines: Vec<String> = interp
+            .captured()
+            .lines()
+            .map(ToString::to_string)
+            .collect();
+        assert_eq!(lines.len(), 7, "lines = {lines:?}");
+        assert_eq!(lines[0], "sqrt(2)");
+        assert_eq!(lines[1], "2");
+        assert!(lines[2].starts_with("1.414213"), "{}", lines[2]);
+        assert_eq!(lines[3], "2^(1/3)");
+        assert_eq!(lines[4], "2");
+        assert_eq!(lines[5], "2");
+        assert_eq!(lines[6], "Some(true)");
+    }
+}
+
