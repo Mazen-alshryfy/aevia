@@ -7049,6 +7049,10 @@ impl Checker {
         }
     }
 
+    #[allow(
+        clippy::too_many_lines,
+        reason = "bidirectional checking dispatches literal, unit, lambda, assuming, if, and block rules together"
+    )]
     fn check_inner(
         &mut self,
         expr: &Expr,

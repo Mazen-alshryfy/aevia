@@ -1100,23 +1100,19 @@ impl UnitTable {
         // so the path selects nothing further; it must still name a units
         // module, otherwise `3 p.x` would be a unit literal.
         let local = match name.rsplit_once('.') {
-            | Some((module, unit))
-                if matches!(
-                    module,
-                    "Units"
-                        | "Units.Astronomy"
-                        | "Units.Atomic"
-                        | "Units.CGS"
-                        | "Units.Constants"
-                        | "Units.Geometrized"
-                        | "Units.Imperial"
-                        | "Units.Natural"
-                        | "Units.Planck"
-                        | "Units.SI"
-                ) =>
-            {
-                unit
-            },
+            | Some((
+                "Units"
+                | "Units.Astronomy"
+                | "Units.Atomic"
+                | "Units.CGS"
+                | "Units.Constants"
+                | "Units.Geometrized"
+                | "Units.Imperial"
+                | "Units.Natural"
+                | "Units.Planck"
+                | "Units.SI",
+                unit,
+            )) => unit,
             | _ => name,
         };
         let unit = self

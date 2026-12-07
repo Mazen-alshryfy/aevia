@@ -983,7 +983,7 @@ fn call_inner(
                 let len = flat.len();
                 let mut result = build_tensor(flat, vec![len], template.dim.clone());
                 if let Value::Tensor(ref mut out) = result {
-                    Rc::make_mut(out).display = template.display.clone();
+                    Rc::make_mut(out).display.clone_from(&template.display);
                 }
                 return Ok(crate::host_witness::preserve_tensor_schema(
                     result, &template,
