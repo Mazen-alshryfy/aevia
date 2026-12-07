@@ -532,10 +532,59 @@ fn the_constants_module_declares_each_name_once() {
         duplicates.is_empty(),
         "a module cannot define one name twice: {duplicates:?}"
     );
-    for expected in ["m_u", "m_u_2"] {
+    for expected in [
+        "M_u", "m_u", "N_A", "G", "F", "R", "K_J", "G_0", "R_K", "R_inf", "Phi_0", "K_cd", "T_tp",
+    ] {
         assert!(
             names.iter().any(|name| name == expected),
             "`{expected}` is missing; bindings are {names:?}"
+        );
+    }
+    assert!(
+        !names.iter().any(|name| name == "m_u_2"),
+        "molar and atomic mass constants must not collide to `m_u_2`: {names:?}"
+    );
+
+    let (_, generated_body) = text
+        .split_once("module Constants\n")
+        .expect("codegen::constants emits module header");
+    let (_, checked_in_body) = include_str!("../../aevia-std/stdlib/Units/Constants.aev")
+        .split_once("module Units.Constants\n")
+        .expect("Units/Constants.aev declares module");
+    assert_eq!(
+        checked_in_body, generated_body,
+        "Units/Constants.aev must match codegen::constants"
+    );
+
+    for (sys, module, checked_in) in [
+        (
+            "natural",
+            "Units.Natural",
+            include_str!("../../aevia-std/stdlib/Units/Natural.aev"),
+        ),
+        (
+            "planck",
+            "Units.Planck",
+            include_str!("../../aevia-std/stdlib/Units/Planck.aev"),
+        ),
+        (
+            "atomic",
+            "Units.Atomic",
+            include_str!("../../aevia-std/stdlib/Units/Atomic.aev"),
+        ),
+        (
+            "geometrized",
+            "Units.Geometrized",
+            include_str!("../../aevia-std/stdlib/Units/Geometrized.aev"),
+        ),
+    ] {
+        let found = registry()
+            .unit_system(sys)
+            .unwrap_or_else(|| panic!("missing unit system `{sys}`"));
+        assert_eq!(
+            checked_in,
+            codegen::system_constants(registry(), &found, module),
+            "{module} must match codegen::system_constants"
         );
     }
 }

@@ -311,10 +311,9 @@ pub fn constants(registry: &Registry) -> String {
         "Constants",
         "The CODATA constants the kernel carries.",
     );
-    // Two symbols can lowercase to one binding: `M_u` (molar mass constant)
-    // and `m_u` (atomic mass constant) both spell `m_u`, and a module cannot
-    // define one name twice. The second keeps its symbol with a numeric
-    // suffix, in symbol order, so the output stays deterministic.
+    // Preserve each constant's manifest symbol casing (`M_u` vs `m_u`, `N_A`,
+    // `G`, ...). If two manifest symbols still collide after sanitising, keep
+    // them distinct with a deterministic numeric suffix.
     let mut used: std::collections::HashSet<String> = std::collections::HashSet::new();
     // `pi` is the exact symbolic prelude constant. Rounding it to a decimal
     // here would change every constant whose manifest scale includes pi.
@@ -333,7 +332,7 @@ pub fn constants(registry: &Registry) -> String {
         } else {
             format!("Real[{dim}]")
         };
-        let mut binding = value_name(&constant.symbol);
+        let mut binding = sanitise(&constant.symbol);
         if !used.insert(binding.clone()) {
             for suffix in 2.. {
                 let candidate = format!("{binding}_{suffix}");
@@ -397,7 +396,7 @@ pub fn system_constants(
         if has_owned_dimension(&constant.dim) {
             continue;
         }
-        let mut binding = value_name(&constant.symbol);
+        let mut binding = sanitise(&constant.symbol);
         if !used.insert(binding.clone()) {
             for suffix in 2.. {
                 let candidate = format!("{binding}_{suffix}");

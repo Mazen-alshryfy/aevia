@@ -1504,96 +1504,96 @@
       "decls": [
         {
           "kind": "let",
-          "name": "f",
-          "signature": "let f: Float[1/Amount]",
+          "name": "F",
+          "signature": "let F: Float[1/Amount]",
           "doc": "Faraday constant (SI 2019 definition, exact).\nThe conversion uses a fractional power, so this constant is a `Float` in these units.",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "g",
-          "signature": "let g: Real[Length^3/(Mass*Time^2)]",
+          "name": "G",
+          "signature": "let G: Real[Length^3/(Mass*Time^2)]",
           "doc": "Newtonian constant of gravitation (CODATA 2022, measured)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "g_0",
-          "signature": "let g_0: Real[Current^2*Time^3/(Length^2*Mass)]",
+          "name": "G_0",
+          "signature": "let G_0: Real[Current^2*Time^3/(Length^2*Mass)]",
           "doc": "conductance quantum (SI 2019 definition, exact)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "k_J",
-          "signature": "let k_J: Float",
+          "name": "K_J",
+          "signature": "let K_J: Float",
           "doc": "Josephson constant (SI 2019 definition, exact).\nThe conversion uses a fractional power, so this constant is a `Float` in these units.",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "k_cd",
-          "signature": "let k_cd: Real[Luminosity*Time^3/(Length^2*Mass)]",
+          "name": "K_cd",
+          "signature": "let K_cd: Real[Luminosity*Time^3/(Length^2*Mass)]",
           "doc": "luminous efficacy (SI 2019 definition, exact)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "m_u",
-          "signature": "let m_u: Real[Mass/Amount]",
+          "name": "M_u",
+          "signature": "let M_u: Real[Mass/Amount]",
           "doc": "molar mass constant (SI 2019 definition, exact)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "n_A",
-          "signature": "let n_A: Real[1/Amount]",
+          "name": "N_A",
+          "signature": "let N_A: Real[1/Amount]",
           "doc": "Avogadro constant (SI 2019 definition, exact)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "phi_0",
-          "signature": "let phi_0: Float",
+          "name": "Phi_0",
+          "signature": "let Phi_0: Float",
           "doc": "magnetic flux quantum (SI 2019 definition, exact).\nThe conversion uses a fractional power, so this constant is a `Float` in these units.",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "r",
-          "signature": "let r: Real[Length^2*Mass/(Amount*Temperature*Time^2)]",
+          "name": "R",
+          "signature": "let R: Real[Length^2*Mass/(Amount*Temperature*Time^2)]",
           "doc": "molar gas constant (SI 2019 definition, exact)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "r_K",
-          "signature": "let r_K: Real[Length^2*Mass/(Current^2*Time^3)]",
+          "name": "R_K",
+          "signature": "let R_K: Real[Length^2*Mass/(Current^2*Time^3)]",
           "doc": "von Klitzing constant (SI 2019 definition, exact)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "r_inf",
-          "signature": "let r_inf: Real[1/Length]",
+          "name": "R_inf",
+          "signature": "let R_inf: Real[1/Length]",
           "doc": "Rydberg constant (CODATA 2022, measured)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "t_tp",
-          "signature": "let t_tp: Real[Temperature]",
+          "name": "T_tp",
+          "signature": "let T_tp: Real[Temperature]",
           "doc": "triple point of water (CGPM 1954, exact)",
           "private": false,
           "doc_hidden": false
@@ -1712,8 +1712,8 @@
         },
         {
           "kind": "let",
-          "name": "m_u_2",
-          "signature": "let m_u_2: Real[Mass]",
+          "name": "m_u",
+          "signature": "let m_u: Real[Mass]",
           "doc": "atomic mass constant (CODATA 2022, measured)",
           "private": false,
           "doc_hidden": false
@@ -1751,96 +1751,96 @@
       "decls": [
         {
           "kind": "let",
-          "name": "f",
-          "signature": "let f: Float[1/Amount]",
+          "name": "F",
+          "signature": "let F: Float[1/Amount]",
           "doc": "Faraday constant (SI 2019 definition, exact).\nThe conversion uses a fractional power, so this constant is a `Float` in these units.",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "g",
-          "signature": "let g: Real[Length^3/(Mass*Time^2)]",
+          "name": "G",
+          "signature": "let G: Real[Length^3/(Mass*Time^2)]",
           "doc": "Newtonian constant of gravitation (CODATA 2022, measured)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "g_0",
-          "signature": "let g_0: Real[Current^2*Time^3/(Length^2*Mass)]",
+          "name": "G_0",
+          "signature": "let G_0: Real[Current^2*Time^3/(Length^2*Mass)]",
           "doc": "conductance quantum (SI 2019 definition, exact)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "k_J",
-          "signature": "let k_J: Float",
+          "name": "K_J",
+          "signature": "let K_J: Float",
           "doc": "Josephson constant (SI 2019 definition, exact).\nThe conversion uses a fractional power, so this constant is a `Float` in these units.",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "k_cd",
-          "signature": "let k_cd: Real[Luminosity*Time^3/(Length^2*Mass)]",
+          "name": "K_cd",
+          "signature": "let K_cd: Real[Luminosity*Time^3/(Length^2*Mass)]",
           "doc": "luminous efficacy (SI 2019 definition, exact)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "m_u",
-          "signature": "let m_u: Float[1/Amount]",
+          "name": "M_u",
+          "signature": "let M_u: Float[1/Amount]",
           "doc": "molar mass constant (SI 2019 definition, exact).\nThe conversion uses a fractional power, so this constant is a `Float` in these units.",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "n_A",
-          "signature": "let n_A: Real[1/Amount]",
+          "name": "N_A",
+          "signature": "let N_A: Real[1/Amount]",
           "doc": "Avogadro constant (SI 2019 definition, exact)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "phi_0",
-          "signature": "let phi_0: Float",
+          "name": "Phi_0",
+          "signature": "let Phi_0: Float",
           "doc": "magnetic flux quantum (SI 2019 definition, exact).\nThe conversion uses a fractional power, so this constant is a `Float` in these units.",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "r",
-          "signature": "let r: Real[Length^2*Mass/(Amount*Temperature*Time^2)]",
+          "name": "R",
+          "signature": "let R: Real[Length^2*Mass/(Amount*Temperature*Time^2)]",
           "doc": "molar gas constant (SI 2019 definition, exact)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "r_K",
-          "signature": "let r_K: Real[Length^2*Mass/(Current^2*Time^3)]",
+          "name": "R_K",
+          "signature": "let R_K: Real[Length^2*Mass/(Current^2*Time^3)]",
           "doc": "von Klitzing constant (SI 2019 definition, exact)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "r_inf",
-          "signature": "let r_inf: Float",
+          "name": "R_inf",
+          "signature": "let R_inf: Float",
           "doc": "Rydberg constant (CODATA 2022, measured).\nThe conversion uses a fractional power, so this constant is a `Float` in these units.",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "t_tp",
-          "signature": "let t_tp: Float",
+          "name": "T_tp",
+          "signature": "let T_tp: Float",
           "doc": "triple point of water (CGPM 1954, exact).\nThe conversion uses a fractional power, so this constant is a `Float` in these units.",
           "private": false,
           "doc_hidden": false
@@ -1959,8 +1959,8 @@
         },
         {
           "kind": "let",
-          "name": "m_u_2",
-          "signature": "let m_u_2: Float",
+          "name": "m_u",
+          "signature": "let m_u: Float",
           "doc": "atomic mass constant (CODATA 2022, measured).\nThe conversion uses a fractional power, so this constant is a `Float` in these units.",
           "private": false,
           "doc_hidden": false
@@ -1998,96 +1998,96 @@
       "decls": [
         {
           "kind": "let",
-          "name": "f",
-          "signature": "let f: Real[Current*Time/Amount]",
+          "name": "F",
+          "signature": "let F: Real[Current*Time/Amount]",
           "doc": "Faraday constant (SI 2019 definition, exact)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "g",
-          "signature": "let g: Real[Length^3/(Mass*Time^2)]",
+          "name": "G",
+          "signature": "let G: Real[Length^3/(Mass*Time^2)]",
           "doc": "Newtonian constant of gravitation (CODATA 2022, measured)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "g_0",
-          "signature": "let g_0: Real[Current^2*Time^3/(Length^2*Mass)]",
+          "name": "G_0",
+          "signature": "let G_0: Real[Current^2*Time^3/(Length^2*Mass)]",
           "doc": "conductance quantum (SI 2019 definition, exact)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "k_J",
-          "signature": "let k_J: Real[Current*Time^2/(Length^2*Mass)]",
+          "name": "K_J",
+          "signature": "let K_J: Real[Current*Time^2/(Length^2*Mass)]",
           "doc": "Josephson constant (SI 2019 definition, exact)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "k_cd",
-          "signature": "let k_cd: Real[Luminosity*Time^3/(Length^2*Mass)]",
+          "name": "K_cd",
+          "signature": "let K_cd: Real[Luminosity*Time^3/(Length^2*Mass)]",
           "doc": "luminous efficacy (SI 2019 definition, exact)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "m_u",
-          "signature": "let m_u: Real[Mass/Amount]",
+          "name": "M_u",
+          "signature": "let M_u: Real[Mass/Amount]",
           "doc": "molar mass constant (SI 2019 definition, exact)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "n_A",
-          "signature": "let n_A: Real[1/Amount]",
+          "name": "N_A",
+          "signature": "let N_A: Real[1/Amount]",
           "doc": "Avogadro constant (SI 2019 definition, exact)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "phi_0",
-          "signature": "let phi_0: Real[Length^2*Mass/(Current*Time^2)]",
+          "name": "Phi_0",
+          "signature": "let Phi_0: Real[Length^2*Mass/(Current*Time^2)]",
           "doc": "magnetic flux quantum (SI 2019 definition, exact)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "r",
-          "signature": "let r: Real[Length^2*Mass/(Amount*Temperature*Time^2)]",
+          "name": "R",
+          "signature": "let R: Real[Length^2*Mass/(Amount*Temperature*Time^2)]",
           "doc": "molar gas constant (SI 2019 definition, exact)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "r_K",
-          "signature": "let r_K: Real[Length^2*Mass/(Current^2*Time^3)]",
+          "name": "R_K",
+          "signature": "let R_K: Real[Length^2*Mass/(Current^2*Time^3)]",
           "doc": "von Klitzing constant (SI 2019 definition, exact)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "r_inf",
-          "signature": "let r_inf: Real[1/Length]",
+          "name": "R_inf",
+          "signature": "let R_inf: Real[1/Length]",
           "doc": "Rydberg constant (CODATA 2022, measured)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "t_tp",
-          "signature": "let t_tp: Real[Temperature]",
+          "name": "T_tp",
+          "signature": "let T_tp: Real[Temperature]",
           "doc": "triple point of water (CGPM 1954, exact)",
           "private": false,
           "doc_hidden": false
@@ -2206,8 +2206,8 @@
         },
         {
           "kind": "let",
-          "name": "m_u_2",
-          "signature": "let m_u_2: Real[Mass]",
+          "name": "m_u",
+          "signature": "let m_u: Real[Mass]",
           "doc": "atomic mass constant (CODATA 2022, measured)",
           "private": false,
           "doc_hidden": false
@@ -2245,96 +2245,96 @@
       "decls": [
         {
           "kind": "let",
-          "name": "f",
-          "signature": "let f: Real[Current*Time/Amount]",
+          "name": "F",
+          "signature": "let F: Real[Current*Time/Amount]",
           "doc": "Faraday constant (SI 2019 definition, exact)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "g",
-          "signature": "let g: Real[Length^3/(Mass*Time^2)]",
+          "name": "G",
+          "signature": "let G: Real[Length^3/(Mass*Time^2)]",
           "doc": "Newtonian constant of gravitation (CODATA 2022, measured)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "g_0",
-          "signature": "let g_0: Real[Current^2*Time^3/(Length^2*Mass)]",
+          "name": "G_0",
+          "signature": "let G_0: Real[Current^2*Time^3/(Length^2*Mass)]",
           "doc": "conductance quantum (SI 2019 definition, exact)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "k_J",
-          "signature": "let k_J: Real[Current*Time^2/(Length^2*Mass)]",
+          "name": "K_J",
+          "signature": "let K_J: Real[Current*Time^2/(Length^2*Mass)]",
           "doc": "Josephson constant (SI 2019 definition, exact)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "k_cd",
-          "signature": "let k_cd: Real[Luminosity*Time^3/(Length^2*Mass)]",
+          "name": "K_cd",
+          "signature": "let K_cd: Real[Luminosity*Time^3/(Length^2*Mass)]",
           "doc": "luminous efficacy (SI 2019 definition, exact)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "m_u",
-          "signature": "let m_u: Real[Mass/Amount]",
+          "name": "M_u",
+          "signature": "let M_u: Real[Mass/Amount]",
           "doc": "molar mass constant (SI 2019 definition, exact)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "n_A",
-          "signature": "let n_A: Real[1/Amount]",
+          "name": "N_A",
+          "signature": "let N_A: Real[1/Amount]",
           "doc": "Avogadro constant (SI 2019 definition, exact)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "phi_0",
-          "signature": "let phi_0: Real[Length^2*Mass/(Current*Time^2)]",
+          "name": "Phi_0",
+          "signature": "let Phi_0: Real[Length^2*Mass/(Current*Time^2)]",
           "doc": "magnetic flux quantum (SI 2019 definition, exact)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "r",
-          "signature": "let r: Real[Length^2*Mass/(Amount*Temperature*Time^2)]",
+          "name": "R",
+          "signature": "let R: Real[Length^2*Mass/(Amount*Temperature*Time^2)]",
           "doc": "molar gas constant (SI 2019 definition, exact)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "r_K",
-          "signature": "let r_K: Real[Length^2*Mass/(Current^2*Time^3)]",
+          "name": "R_K",
+          "signature": "let R_K: Real[Length^2*Mass/(Current^2*Time^3)]",
           "doc": "von Klitzing constant (SI 2019 definition, exact)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "r_inf",
-          "signature": "let r_inf: Real[1/Length]",
+          "name": "R_inf",
+          "signature": "let R_inf: Real[1/Length]",
           "doc": "Rydberg constant (CODATA 2022, measured)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "t_tp",
-          "signature": "let t_tp: Real[Temperature]",
+          "name": "T_tp",
+          "signature": "let T_tp: Real[Temperature]",
           "doc": "triple point of water (CGPM 1954, exact)",
           "private": false,
           "doc_hidden": false
@@ -2453,8 +2453,8 @@
         },
         {
           "kind": "let",
-          "name": "m_u_2",
-          "signature": "let m_u_2: Real[Mass]",
+          "name": "m_u",
+          "signature": "let m_u: Real[Mass]",
           "doc": "atomic mass constant (CODATA 2022, measured)",
           "private": false,
           "doc_hidden": false
@@ -2492,96 +2492,96 @@
       "decls": [
         {
           "kind": "let",
-          "name": "f",
-          "signature": "let f: Real[Current*Time/Amount]",
+          "name": "F",
+          "signature": "let F: Real[Current*Time/Amount]",
           "doc": "Faraday constant (SI 2019 definition, exact)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "g",
-          "signature": "let g: Real[Length^3/(Mass*Time^2)]",
+          "name": "G",
+          "signature": "let G: Real[Length^3/(Mass*Time^2)]",
           "doc": "Newtonian constant of gravitation (CODATA 2022, measured)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "g_0",
-          "signature": "let g_0: Real[Current^2*Time^3/(Length^2*Mass)]",
+          "name": "G_0",
+          "signature": "let G_0: Real[Current^2*Time^3/(Length^2*Mass)]",
           "doc": "conductance quantum (SI 2019 definition, exact)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "k_J",
-          "signature": "let k_J: Real[Current*Time^2/(Length^2*Mass)]",
+          "name": "K_J",
+          "signature": "let K_J: Real[Current*Time^2/(Length^2*Mass)]",
           "doc": "Josephson constant (SI 2019 definition, exact)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "k_cd",
-          "signature": "let k_cd: Real[Luminosity*Time^3/(Length^2*Mass)]",
+          "name": "K_cd",
+          "signature": "let K_cd: Real[Luminosity*Time^3/(Length^2*Mass)]",
           "doc": "luminous efficacy (SI 2019 definition, exact)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "m_u",
-          "signature": "let m_u: Real[Mass/Amount]",
+          "name": "M_u",
+          "signature": "let M_u: Real[Mass/Amount]",
           "doc": "molar mass constant (SI 2019 definition, exact)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "n_A",
-          "signature": "let n_A: Real[1/Amount]",
+          "name": "N_A",
+          "signature": "let N_A: Real[1/Amount]",
           "doc": "Avogadro constant (SI 2019 definition, exact)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "phi_0",
-          "signature": "let phi_0: Real[Length^2*Mass/(Current*Time^2)]",
+          "name": "Phi_0",
+          "signature": "let Phi_0: Real[Length^2*Mass/(Current*Time^2)]",
           "doc": "magnetic flux quantum (SI 2019 definition, exact)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "r",
-          "signature": "let r: Real[Length^2*Mass/(Amount*Temperature*Time^2)]",
+          "name": "R",
+          "signature": "let R: Real[Length^2*Mass/(Amount*Temperature*Time^2)]",
           "doc": "molar gas constant (SI 2019 definition, exact)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "r_K",
-          "signature": "let r_K: Real[Length^2*Mass/(Current^2*Time^3)]",
+          "name": "R_K",
+          "signature": "let R_K: Real[Length^2*Mass/(Current^2*Time^3)]",
           "doc": "von Klitzing constant (SI 2019 definition, exact)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "r_inf",
-          "signature": "let r_inf: Real[1/Length]",
+          "name": "R_inf",
+          "signature": "let R_inf: Real[1/Length]",
           "doc": "Rydberg constant (CODATA 2022, measured)",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "t_tp",
-          "signature": "let t_tp: Real[Temperature]",
+          "name": "T_tp",
+          "signature": "let T_tp: Real[Temperature]",
           "doc": "triple point of water (CGPM 1954, exact)",
           "private": false,
           "doc_hidden": false
@@ -2700,8 +2700,8 @@
         },
         {
           "kind": "let",
-          "name": "m_u_2",
-          "signature": "let m_u_2: Real[Mass]",
+          "name": "m_u",
+          "signature": "let m_u: Real[Mass]",
           "doc": "atomic mass constant (CODATA 2022, measured)",
           "private": false,
           "doc_hidden": false
@@ -75564,96 +75564,96 @@
       "decls": [
         {
           "kind": "let",
-          "name": "f",
-          "signature": "let f: Float[1/Amount]",
+          "name": "F",
+          "signature": "let F: Float[1/Amount]",
           "doc": "法拉第常数。2019 年 SI 定义的精确值。\n\n换算到本单位制时需要用到分数次幂，因此该常数以 `Float` 表示。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "g",
-          "signature": "let g: Real[Length^3/(Mass*Time^2)]",
+          "name": "G",
+          "signature": "let G: Real[Length^3/(Mass*Time^2)]",
           "doc": "牛顿万有引力常数。采用 CODATA 2022 的测得值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "g_0",
-          "signature": "let g_0: Real[Current^2*Time^3/(Length^2*Mass)]",
+          "name": "G_0",
+          "signature": "let G_0: Real[Current^2*Time^3/(Length^2*Mass)]",
           "doc": "电导量子。2019 年 SI 定义的精确值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "k_J",
-          "signature": "let k_J: Float",
+          "name": "K_J",
+          "signature": "let K_J: Float",
           "doc": "约瑟夫森常数。2019 年 SI 定义的精确值。\n\n换算到本单位制时需要用到分数次幂，因此该常数以 `Float` 表示。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "k_cd",
-          "signature": "let k_cd: Real[Luminosity*Time^3/(Length^2*Mass)]",
+          "name": "K_cd",
+          "signature": "let K_cd: Real[Luminosity*Time^3/(Length^2*Mass)]",
           "doc": "光视效能常数。2019 年 SI 定义的精确值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "m_u",
-          "signature": "let m_u: Real[Mass/Amount]",
+          "name": "M_u",
+          "signature": "let M_u: Real[Mass/Amount]",
           "doc": "摩尔质量常数。采用单位表给出的 SI 参考值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "n_A",
-          "signature": "let n_A: Real[1/Amount]",
+          "name": "N_A",
+          "signature": "let N_A: Real[1/Amount]",
           "doc": "阿伏伽德罗常数。2019 年 SI 定义的精确值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "phi_0",
-          "signature": "let phi_0: Float",
+          "name": "Phi_0",
+          "signature": "let Phi_0: Float",
           "doc": "磁通量子。2019 年 SI 定义的精确值。\n\n换算到本单位制时需要用到分数次幂，因此该常数以 `Float` 表示。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "r",
-          "signature": "let r: Real[Length^2*Mass/(Amount*Temperature*Time^2)]",
+          "name": "R",
+          "signature": "let R: Real[Length^2*Mass/(Amount*Temperature*Time^2)]",
           "doc": "摩尔气体常数。由 SI 定义常数给出的精确值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "r_K",
-          "signature": "let r_K: Real[Length^2*Mass/(Current^2*Time^3)]",
+          "name": "R_K",
+          "signature": "let R_K: Real[Length^2*Mass/(Current^2*Time^3)]",
           "doc": "冯·克利青常数。由 SI 定义常数给出的精确值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "r_inf",
-          "signature": "let r_inf: Real[1/Length]",
+          "name": "R_inf",
+          "signature": "let R_inf: Real[1/Length]",
           "doc": "里德伯常数。采用 CODATA 2022 的测得值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "t_tp",
-          "signature": "let t_tp: Real[Temperature]",
+          "name": "T_tp",
+          "signature": "let T_tp: Real[Temperature]",
           "doc": "水的三相点温度。采用 1954 年国际计量大会的历史参考值。",
           "private": false,
           "doc_hidden": false
@@ -75772,8 +75772,8 @@
         },
         {
           "kind": "let",
-          "name": "m_u_2",
-          "signature": "let m_u_2: Real[Mass]",
+          "name": "m_u",
+          "signature": "let m_u: Real[Mass]",
           "doc": "原子质量常数。采用 CODATA 2022 的测得值。",
           "private": false,
           "doc_hidden": false
@@ -75811,96 +75811,96 @@
       "decls": [
         {
           "kind": "let",
-          "name": "f",
-          "signature": "let f: Float[1/Amount]",
+          "name": "F",
+          "signature": "let F: Float[1/Amount]",
           "doc": "法拉第常数。2019 年 SI 定义的精确值。\n\n换算到本单位制时需要用到分数次幂，因此该常数以 `Float` 表示。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "g",
-          "signature": "let g: Real[Length^3/(Mass*Time^2)]",
+          "name": "G",
+          "signature": "let G: Real[Length^3/(Mass*Time^2)]",
           "doc": "牛顿万有引力常数。采用 CODATA 2022 的测得值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "g_0",
-          "signature": "let g_0: Real[Current^2*Time^3/(Length^2*Mass)]",
+          "name": "G_0",
+          "signature": "let G_0: Real[Current^2*Time^3/(Length^2*Mass)]",
           "doc": "电导量子。2019 年 SI 定义的精确值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "k_J",
-          "signature": "let k_J: Float",
+          "name": "K_J",
+          "signature": "let K_J: Float",
           "doc": "约瑟夫森常数。2019 年 SI 定义的精确值。\n\n换算到本单位制时需要用到分数次幂，因此该常数以 `Float` 表示。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "k_cd",
-          "signature": "let k_cd: Real[Luminosity*Time^3/(Length^2*Mass)]",
+          "name": "K_cd",
+          "signature": "let K_cd: Real[Luminosity*Time^3/(Length^2*Mass)]",
           "doc": "光视效能常数。2019 年 SI 定义的精确值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "m_u",
-          "signature": "let m_u: Float[1/Amount]",
+          "name": "M_u",
+          "signature": "let M_u: Float[1/Amount]",
           "doc": "摩尔质量常数。采用单位表给出的 SI 参考值。\n\n换算到本单位制时需要用到分数次幂，因此该常数以 `Float` 表示。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "n_A",
-          "signature": "let n_A: Real[1/Amount]",
+          "name": "N_A",
+          "signature": "let N_A: Real[1/Amount]",
           "doc": "阿伏伽德罗常数。2019 年 SI 定义的精确值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "phi_0",
-          "signature": "let phi_0: Float",
+          "name": "Phi_0",
+          "signature": "let Phi_0: Float",
           "doc": "磁通量子。2019 年 SI 定义的精确值。\n\n换算到本单位制时需要用到分数次幂，因此该常数以 `Float` 表示。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "r",
-          "signature": "let r: Real[Length^2*Mass/(Amount*Temperature*Time^2)]",
+          "name": "R",
+          "signature": "let R: Real[Length^2*Mass/(Amount*Temperature*Time^2)]",
           "doc": "摩尔气体常数。由 SI 定义常数给出的精确值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "r_K",
-          "signature": "let r_K: Real[Length^2*Mass/(Current^2*Time^3)]",
+          "name": "R_K",
+          "signature": "let R_K: Real[Length^2*Mass/(Current^2*Time^3)]",
           "doc": "冯·克利青常数。由 SI 定义常数给出的精确值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "r_inf",
-          "signature": "let r_inf: Float",
+          "name": "R_inf",
+          "signature": "let R_inf: Float",
           "doc": "里德伯常数。采用 CODATA 2022 的测得值。\n\n换算到本单位制时需要用到分数次幂，因此该常数以 `Float` 表示。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "t_tp",
-          "signature": "let t_tp: Float",
+          "name": "T_tp",
+          "signature": "let T_tp: Float",
           "doc": "水的三相点温度。采用 1954 年国际计量大会的历史参考值。\n\n换算到本单位制时需要用到分数次幂，因此该常数以 `Float` 表示。",
           "private": false,
           "doc_hidden": false
@@ -76019,8 +76019,8 @@
         },
         {
           "kind": "let",
-          "name": "m_u_2",
-          "signature": "let m_u_2: Float",
+          "name": "m_u",
+          "signature": "let m_u: Float",
           "doc": "原子质量常数。采用 CODATA 2022 的测得值。\n\n换算到本单位制时需要用到分数次幂，因此该常数以 `Float` 表示。",
           "private": false,
           "doc_hidden": false
@@ -76058,96 +76058,96 @@
       "decls": [
         {
           "kind": "let",
-          "name": "f",
-          "signature": "let f: Real[Current*Time/Amount]",
+          "name": "F",
+          "signature": "let F: Real[Current*Time/Amount]",
           "doc": "法拉第常数。2019 年 SI 定义的精确值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "g",
-          "signature": "let g: Real[Length^3/(Mass*Time^2)]",
+          "name": "G",
+          "signature": "let G: Real[Length^3/(Mass*Time^2)]",
           "doc": "牛顿万有引力常数。采用 CODATA 2022 的测得值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "g_0",
-          "signature": "let g_0: Real[Current^2*Time^3/(Length^2*Mass)]",
+          "name": "G_0",
+          "signature": "let G_0: Real[Current^2*Time^3/(Length^2*Mass)]",
           "doc": "电导量子。2019 年 SI 定义的精确值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "k_J",
-          "signature": "let k_J: Real[Current*Time^2/(Length^2*Mass)]",
+          "name": "K_J",
+          "signature": "let K_J: Real[Current*Time^2/(Length^2*Mass)]",
           "doc": "约瑟夫森常数。2019 年 SI 定义的精确值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "k_cd",
-          "signature": "let k_cd: Real[Luminosity*Time^3/(Length^2*Mass)]",
+          "name": "K_cd",
+          "signature": "let K_cd: Real[Luminosity*Time^3/(Length^2*Mass)]",
           "doc": "光视效能常数。2019 年 SI 定义的精确值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "m_u",
-          "signature": "let m_u: Real[Mass/Amount]",
+          "name": "M_u",
+          "signature": "let M_u: Real[Mass/Amount]",
           "doc": "摩尔质量常数。采用单位表给出的 SI 参考值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "n_A",
-          "signature": "let n_A: Real[1/Amount]",
+          "name": "N_A",
+          "signature": "let N_A: Real[1/Amount]",
           "doc": "阿伏伽德罗常数。2019 年 SI 定义的精确值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "phi_0",
-          "signature": "let phi_0: Real[Length^2*Mass/(Current*Time^2)]",
+          "name": "Phi_0",
+          "signature": "let Phi_0: Real[Length^2*Mass/(Current*Time^2)]",
           "doc": "磁通量子。2019 年 SI 定义的精确值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "r",
-          "signature": "let r: Real[Length^2*Mass/(Amount*Temperature*Time^2)]",
+          "name": "R",
+          "signature": "let R: Real[Length^2*Mass/(Amount*Temperature*Time^2)]",
           "doc": "摩尔气体常数。由 SI 定义常数给出的精确值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "r_K",
-          "signature": "let r_K: Real[Length^2*Mass/(Current^2*Time^3)]",
+          "name": "R_K",
+          "signature": "let R_K: Real[Length^2*Mass/(Current^2*Time^3)]",
           "doc": "冯·克利青常数。由 SI 定义常数给出的精确值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "r_inf",
-          "signature": "let r_inf: Real[1/Length]",
+          "name": "R_inf",
+          "signature": "let R_inf: Real[1/Length]",
           "doc": "里德伯常数。采用 CODATA 2022 的测得值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "t_tp",
-          "signature": "let t_tp: Real[Temperature]",
+          "name": "T_tp",
+          "signature": "let T_tp: Real[Temperature]",
           "doc": "水的三相点温度。采用 1954 年国际计量大会的历史参考值。",
           "private": false,
           "doc_hidden": false
@@ -76266,8 +76266,8 @@
         },
         {
           "kind": "let",
-          "name": "m_u_2",
-          "signature": "let m_u_2: Real[Mass]",
+          "name": "m_u",
+          "signature": "let m_u: Real[Mass]",
           "doc": "原子质量常数。采用 CODATA 2022 的测得值。",
           "private": false,
           "doc_hidden": false
@@ -76305,96 +76305,96 @@
       "decls": [
         {
           "kind": "let",
-          "name": "f",
-          "signature": "let f: Real[Current*Time/Amount]",
+          "name": "F",
+          "signature": "let F: Real[Current*Time/Amount]",
           "doc": "法拉第常数。2019 年 SI 定义的精确值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "g",
-          "signature": "let g: Real[Length^3/(Mass*Time^2)]",
+          "name": "G",
+          "signature": "let G: Real[Length^3/(Mass*Time^2)]",
           "doc": "牛顿万有引力常数。采用 CODATA 2022 的测得值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "g_0",
-          "signature": "let g_0: Real[Current^2*Time^3/(Length^2*Mass)]",
+          "name": "G_0",
+          "signature": "let G_0: Real[Current^2*Time^3/(Length^2*Mass)]",
           "doc": "电导量子。2019 年 SI 定义的精确值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "k_J",
-          "signature": "let k_J: Real[Current*Time^2/(Length^2*Mass)]",
+          "name": "K_J",
+          "signature": "let K_J: Real[Current*Time^2/(Length^2*Mass)]",
           "doc": "约瑟夫森常数。2019 年 SI 定义的精确值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "k_cd",
-          "signature": "let k_cd: Real[Luminosity*Time^3/(Length^2*Mass)]",
+          "name": "K_cd",
+          "signature": "let K_cd: Real[Luminosity*Time^3/(Length^2*Mass)]",
           "doc": "光视效能常数。2019 年 SI 定义的精确值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "m_u",
-          "signature": "let m_u: Real[Mass/Amount]",
+          "name": "M_u",
+          "signature": "let M_u: Real[Mass/Amount]",
           "doc": "摩尔质量常数。采用单位表给出的 SI 参考值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "n_A",
-          "signature": "let n_A: Real[1/Amount]",
+          "name": "N_A",
+          "signature": "let N_A: Real[1/Amount]",
           "doc": "阿伏伽德罗常数。2019 年 SI 定义的精确值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "phi_0",
-          "signature": "let phi_0: Real[Length^2*Mass/(Current*Time^2)]",
+          "name": "Phi_0",
+          "signature": "let Phi_0: Real[Length^2*Mass/(Current*Time^2)]",
           "doc": "磁通量子。2019 年 SI 定义的精确值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "r",
-          "signature": "let r: Real[Length^2*Mass/(Amount*Temperature*Time^2)]",
+          "name": "R",
+          "signature": "let R: Real[Length^2*Mass/(Amount*Temperature*Time^2)]",
           "doc": "摩尔气体常数。由 SI 定义常数给出的精确值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "r_K",
-          "signature": "let r_K: Real[Length^2*Mass/(Current^2*Time^3)]",
+          "name": "R_K",
+          "signature": "let R_K: Real[Length^2*Mass/(Current^2*Time^3)]",
           "doc": "冯·克利青常数。由 SI 定义常数给出的精确值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "r_inf",
-          "signature": "let r_inf: Real[1/Length]",
+          "name": "R_inf",
+          "signature": "let R_inf: Real[1/Length]",
           "doc": "里德伯常数。采用 CODATA 2022 的测得值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "t_tp",
-          "signature": "let t_tp: Real[Temperature]",
+          "name": "T_tp",
+          "signature": "let T_tp: Real[Temperature]",
           "doc": "水的三相点温度。采用 1954 年国际计量大会的历史参考值。",
           "private": false,
           "doc_hidden": false
@@ -76513,8 +76513,8 @@
         },
         {
           "kind": "let",
-          "name": "m_u_2",
-          "signature": "let m_u_2: Real[Mass]",
+          "name": "m_u",
+          "signature": "let m_u: Real[Mass]",
           "doc": "原子质量常数。采用 CODATA 2022 的测得值。",
           "private": false,
           "doc_hidden": false
@@ -76552,96 +76552,96 @@
       "decls": [
         {
           "kind": "let",
-          "name": "f",
-          "signature": "let f: Real[Current*Time/Amount]",
+          "name": "F",
+          "signature": "let F: Real[Current*Time/Amount]",
           "doc": "法拉第常数。2019 年 SI 定义的精确值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "g",
-          "signature": "let g: Real[Length^3/(Mass*Time^2)]",
+          "name": "G",
+          "signature": "let G: Real[Length^3/(Mass*Time^2)]",
           "doc": "牛顿万有引力常数。采用 CODATA 2022 的测得值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "g_0",
-          "signature": "let g_0: Real[Current^2*Time^3/(Length^2*Mass)]",
+          "name": "G_0",
+          "signature": "let G_0: Real[Current^2*Time^3/(Length^2*Mass)]",
           "doc": "电导量子。2019 年 SI 定义的精确值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "k_J",
-          "signature": "let k_J: Real[Current*Time^2/(Length^2*Mass)]",
+          "name": "K_J",
+          "signature": "let K_J: Real[Current*Time^2/(Length^2*Mass)]",
           "doc": "约瑟夫森常数。2019 年 SI 定义的精确值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "k_cd",
-          "signature": "let k_cd: Real[Luminosity*Time^3/(Length^2*Mass)]",
+          "name": "K_cd",
+          "signature": "let K_cd: Real[Luminosity*Time^3/(Length^2*Mass)]",
           "doc": "光视效能常数。2019 年 SI 定义的精确值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "m_u",
-          "signature": "let m_u: Real[Mass/Amount]",
+          "name": "M_u",
+          "signature": "let M_u: Real[Mass/Amount]",
           "doc": "摩尔质量常数。采用单位表给出的 SI 参考值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "n_A",
-          "signature": "let n_A: Real[1/Amount]",
+          "name": "N_A",
+          "signature": "let N_A: Real[1/Amount]",
           "doc": "阿伏伽德罗常数。2019 年 SI 定义的精确值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "phi_0",
-          "signature": "let phi_0: Real[Length^2*Mass/(Current*Time^2)]",
+          "name": "Phi_0",
+          "signature": "let Phi_0: Real[Length^2*Mass/(Current*Time^2)]",
           "doc": "磁通量子。2019 年 SI 定义的精确值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "r",
-          "signature": "let r: Real[Length^2*Mass/(Amount*Temperature*Time^2)]",
+          "name": "R",
+          "signature": "let R: Real[Length^2*Mass/(Amount*Temperature*Time^2)]",
           "doc": "摩尔气体常数。由 SI 定义常数给出的精确值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "r_K",
-          "signature": "let r_K: Real[Length^2*Mass/(Current^2*Time^3)]",
+          "name": "R_K",
+          "signature": "let R_K: Real[Length^2*Mass/(Current^2*Time^3)]",
           "doc": "冯·克利青常数。由 SI 定义常数给出的精确值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "r_inf",
-          "signature": "let r_inf: Real[1/Length]",
+          "name": "R_inf",
+          "signature": "let R_inf: Real[1/Length]",
           "doc": "里德伯常数。采用 CODATA 2022 的测得值。",
           "private": false,
           "doc_hidden": false
         },
         {
           "kind": "let",
-          "name": "t_tp",
-          "signature": "let t_tp: Real[Temperature]",
+          "name": "T_tp",
+          "signature": "let T_tp: Real[Temperature]",
           "doc": "水的三相点温度。采用 1954 年国际计量大会的历史参考值。",
           "private": false,
           "doc_hidden": false
@@ -76760,8 +76760,8 @@
         },
         {
           "kind": "let",
-          "name": "m_u_2",
-          "signature": "let m_u_2: Real[Mass]",
+          "name": "m_u",
+          "signature": "let m_u: Real[Mass]",
           "doc": "原子质量常数。采用 CODATA 2022 的测得值。",
           "private": false,
           "doc_hidden": false

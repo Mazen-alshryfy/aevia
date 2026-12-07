@@ -205,3 +205,96 @@ fn geometrized_and_planck_units() {
     // One metre is 6.187e34 Planck lengths.
     assert!(lines[1].starts_with("Ok(6.187"), "{}", lines[1]);
 }
+
+#[test]
+fn units_constants_and_system_modules_export_documented_uppercase_names() {
+    let qualified = run_loaded(
+        r#"import Units.Constants as C
+import Units.Natural as Nat
+import Units.Planck as Pl
+
+fn main(): IO Unit = do
+    println(show(C.N_A))
+    println(show(approx(C.G)))
+    println(show(approx(C.F)))
+    println(show(approx(C.R)))
+    println(show(C.K_J))
+    println(show(approx(C.G_0)))
+    println(show(approx(C.R_K)))
+    println(show(approx(C.R_inf)))
+    println(show(approx(C.Phi_0)))
+    println(show(C.K_cd))
+    println(show(C.T_tp))
+    println(show(C.M_u))
+    println(show(approx(C.m_u)))
+    println(show(approx(Nat.G)))
+    println(show(Pl.G))
+"#,
+    );
+    let lines: Vec<&str> = qualified.lines().collect();
+    assert_eq!(lines.len(), 15, "{qualified}");
+    assert_eq!(lines[0], "602214076000000000000000 mol^-1");
+    assert!(lines[1].starts_with("Ok(6.6743e-11"), "{}", lines[1]);
+    assert!(lines[2].starts_with("Ok(96485.33212"), "{}", lines[2]);
+    assert!(lines[3].starts_with("Ok(8.314462618"), "{}", lines[3]);
+    assert_eq!(lines[4], "483597848416984 A*m^-2*kg^-1*s^2");
+    assert!(lines[5].starts_with("Ok(7.748091729e-5"), "{}", lines[5]);
+    assert!(lines[6].starts_with("Ok(25812.80745"), "{}", lines[6]);
+    assert!(lines[7].starts_with("Ok(10973731.568"), "{}", lines[7]);
+    assert!(lines[8].starts_with("Ok(2.067833848e-15"), "{}", lines[8]);
+    assert_eq!(lines[9], "683 m^-2*cd*kg^-1*s^3");
+    assert_eq!(lines[10], "273.16 K");
+    assert_eq!(lines[11], "0.001 mol^-1*kg");
+    assert!(lines[12].starts_with("Ok(1.66053906892e-27 kg)"), "{}", lines[12]);
+    assert!(
+        lines[13].starts_with("Ok(2.6135213") && lines[13].contains("e-19"),
+        "{}",
+        lines[13]
+    );
+    assert_eq!(lines[14], "1");
+
+    let natural_check = run_loaded(
+        r#"module CheckNat with units natural
+import Units.Natural as Nat
+
+fn main(): IO Unit = do
+    println(show(approx(Nat.G)))
+"#,
+    );
+    let nat_line = natural_check.trim();
+    assert!(
+        nat_line.starts_with("Ok(6.70883") && nat_line.ends_with("e-57 eV^-2)"),
+        "{nat_line}"
+    );
+
+    let opened = run_loaded(
+        r#"open Units.Constants
+
+fn main(): IO Unit = do
+    println(show(N_A))
+    println(show(M_u))
+"#,
+    );
+    assert_eq!(
+        opened.lines().collect::<Vec<_>>(),
+        vec!["602214076000000000000000 mol^-1", "0.001 mol^-1*kg"]
+    );
+
+    let selective = run_loaded(
+        r#"import Units.Constants { N_A, G, F, R, M_u, m_u }
+
+fn main(): IO Unit = do
+    println(show(N_A))
+    println(show(M_u))
+    println(show(approx(G)))
+    println(show(approx(F)))
+    println(show(approx(R)))
+    println(show(approx(m_u)))
+"#,
+    );
+    let sel_lines: Vec<&str> = selective.lines().collect();
+    assert_eq!(sel_lines.len(), 6, "{selective}");
+    assert_eq!(sel_lines[0], "602214076000000000000000 mol^-1");
+    assert_eq!(sel_lines[1], "0.001 mol^-1*kg");
+    assert!(sel_lines[5].starts_with("Ok(1.66053906892e-27 kg)"), "{}", sel_lines[5]);
+}

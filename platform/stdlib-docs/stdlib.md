@@ -3799,90 +3799,90 @@ Physical constants in particle-physics natural units: c = hbar = k_B = epsilon_0
 Use `module Example with units natural` to apply the same convention
 to your module's unit literals and dimension annotations.
 
-## `let f`
+## `let F`
 
 ```aevia
-let f: Float[1/Amount]
+let F: Float[1/Amount]
 ```
 
 Faraday constant (SI 2019 definition, exact).
 The conversion uses a fractional power, so this constant is a `Float` in these units.
-## `let g`
+## `let G`
 
 ```aevia
-let g: Real[Length^3/(Mass*Time^2)]
+let G: Real[Length^3/(Mass*Time^2)]
 ```
 
 Newtonian constant of gravitation (CODATA 2022, measured)
-## `let g_0`
+## `let G_0`
 
 ```aevia
-let g_0: Real[Current^2*Time^3/(Length^2*Mass)]
+let G_0: Real[Current^2*Time^3/(Length^2*Mass)]
 ```
 
 conductance quantum (SI 2019 definition, exact)
-## `let k_J`
+## `let K_J`
 
 ```aevia
-let k_J: Float
+let K_J: Float
 ```
 
 Josephson constant (SI 2019 definition, exact).
 The conversion uses a fractional power, so this constant is a `Float` in these units.
-## `let k_cd`
+## `let K_cd`
 
 ```aevia
-let k_cd: Real[Luminosity*Time^3/(Length^2*Mass)]
+let K_cd: Real[Luminosity*Time^3/(Length^2*Mass)]
 ```
 
 luminous efficacy (SI 2019 definition, exact)
-## `let m_u`
+## `let M_u`
 
 ```aevia
-let m_u: Real[Mass/Amount]
+let M_u: Real[Mass/Amount]
 ```
 
 molar mass constant (SI 2019 definition, exact)
-## `let n_A`
+## `let N_A`
 
 ```aevia
-let n_A: Real[1/Amount]
+let N_A: Real[1/Amount]
 ```
 
 Avogadro constant (SI 2019 definition, exact)
-## `let phi_0`
+## `let Phi_0`
 
 ```aevia
-let phi_0: Float
+let Phi_0: Float
 ```
 
 magnetic flux quantum (SI 2019 definition, exact).
 The conversion uses a fractional power, so this constant is a `Float` in these units.
-## `let r`
+## `let R`
 
 ```aevia
-let r: Real[Length^2*Mass/(Amount*Temperature*Time^2)]
+let R: Real[Length^2*Mass/(Amount*Temperature*Time^2)]
 ```
 
 molar gas constant (SI 2019 definition, exact)
-## `let r_K`
+## `let R_K`
 
 ```aevia
-let r_K: Real[Length^2*Mass/(Current^2*Time^3)]
+let R_K: Real[Length^2*Mass/(Current^2*Time^3)]
 ```
 
 von Klitzing constant (SI 2019 definition, exact)
-## `let r_inf`
+## `let R_inf`
 
 ```aevia
-let r_inf: Real[1/Length]
+let R_inf: Real[1/Length]
 ```
 
 Rydberg constant (CODATA 2022, measured)
-## `let t_tp`
+## `let T_tp`
 
 ```aevia
-let t_tp: Real[Temperature]
+let T_tp: Real[Temperature]
 ```
 
 triple point of water (CGPM 1954, exact)
@@ -3985,10 +3985,10 @@ let m_p: Real[Mass]
 ```
 
 proton mass (CODATA 2022, measured)
-## `let m_u_2`
+## `let m_u`
 
 ```aevia
-let m_u_2: Real[Mass]
+let m_u: Real[Mass]
 ```
 
 atomic mass constant (CODATA 2022, measured)
@@ -4024,92 +4024,92 @@ Physical constants in Planck units: c = hbar = G = k_B = 4 pi epsilon_0 = 1 (Gau
 Use `module Example with units planck` to apply the same convention
 to your module's unit literals and dimension annotations.
 
-## `let f`
+## `let F`
 
 ```aevia
-let f: Float[1/Amount]
+let F: Float[1/Amount]
 ```
 
 Faraday constant (SI 2019 definition, exact).
 The conversion uses a fractional power, so this constant is a `Float` in these units.
-## `let g`
+## `let G`
 
 ```aevia
-let g: Real[Length^3/(Mass*Time^2)]
+let G: Real[Length^3/(Mass*Time^2)]
 ```
 
 Newtonian constant of gravitation (CODATA 2022, measured)
-## `let g_0`
+## `let G_0`
 
 ```aevia
-let g_0: Real[Current^2*Time^3/(Length^2*Mass)]
+let G_0: Real[Current^2*Time^3/(Length^2*Mass)]
 ```
 
 conductance quantum (SI 2019 definition, exact)
-## `let k_J`
+## `let K_J`
 
 ```aevia
-let k_J: Float
+let K_J: Float
 ```
 
 Josephson constant (SI 2019 definition, exact).
 The conversion uses a fractional power, so this constant is a `Float` in these units.
-## `let k_cd`
+## `let K_cd`
 
 ```aevia
-let k_cd: Real[Luminosity*Time^3/(Length^2*Mass)]
+let K_cd: Real[Luminosity*Time^3/(Length^2*Mass)]
 ```
 
 luminous efficacy (SI 2019 definition, exact)
-## `let m_u`
+## `let M_u`
 
 ```aevia
-let m_u: Float[1/Amount]
+let M_u: Float[1/Amount]
 ```
 
 molar mass constant (SI 2019 definition, exact).
 The conversion uses a fractional power, so this constant is a `Float` in these units.
-## `let n_A`
+## `let N_A`
 
 ```aevia
-let n_A: Real[1/Amount]
+let N_A: Real[1/Amount]
 ```
 
 Avogadro constant (SI 2019 definition, exact)
-## `let phi_0`
+## `let Phi_0`
 
 ```aevia
-let phi_0: Float
+let Phi_0: Float
 ```
 
 magnetic flux quantum (SI 2019 definition, exact).
 The conversion uses a fractional power, so this constant is a `Float` in these units.
-## `let r`
+## `let R`
 
 ```aevia
-let r: Real[Length^2*Mass/(Amount*Temperature*Time^2)]
+let R: Real[Length^2*Mass/(Amount*Temperature*Time^2)]
 ```
 
 molar gas constant (SI 2019 definition, exact)
-## `let r_K`
+## `let R_K`
 
 ```aevia
-let r_K: Real[Length^2*Mass/(Current^2*Time^3)]
+let R_K: Real[Length^2*Mass/(Current^2*Time^3)]
 ```
 
 von Klitzing constant (SI 2019 definition, exact)
-## `let r_inf`
+## `let R_inf`
 
 ```aevia
-let r_inf: Float
+let R_inf: Float
 ```
 
 Rydberg constant (CODATA 2022, measured).
 The conversion uses a fractional power, so this constant is a `Float` in these units.
-## `let t_tp`
+## `let T_tp`
 
 ```aevia
-let t_tp: Float
+let T_tp: Float
 ```
 
 triple point of water (CGPM 1954, exact).
@@ -4219,10 +4219,10 @@ let m_p: Float
 
 proton mass (CODATA 2022, measured).
 The conversion uses a fractional power, so this constant is a `Float` in these units.
-## `let m_u_2`
+## `let m_u`
 
 ```aevia
-let m_u_2: Float
+let m_u: Float
 ```
 
 atomic mass constant (CODATA 2022, measured).
@@ -4259,87 +4259,87 @@ Physical constants in Hartree atomic units: hbar = m_e = e = 4 pi epsilon_0 = 1;
 Use `module Example with units atomic` to apply the same convention
 to your module's unit literals and dimension annotations.
 
-## `let f`
+## `let F`
 
 ```aevia
-let f: Real[Current*Time/Amount]
+let F: Real[Current*Time/Amount]
 ```
 
 Faraday constant (SI 2019 definition, exact)
-## `let g`
+## `let G`
 
 ```aevia
-let g: Real[Length^3/(Mass*Time^2)]
+let G: Real[Length^3/(Mass*Time^2)]
 ```
 
 Newtonian constant of gravitation (CODATA 2022, measured)
-## `let g_0`
+## `let G_0`
 
 ```aevia
-let g_0: Real[Current^2*Time^3/(Length^2*Mass)]
+let G_0: Real[Current^2*Time^3/(Length^2*Mass)]
 ```
 
 conductance quantum (SI 2019 definition, exact)
-## `let k_J`
+## `let K_J`
 
 ```aevia
-let k_J: Real[Current*Time^2/(Length^2*Mass)]
+let K_J: Real[Current*Time^2/(Length^2*Mass)]
 ```
 
 Josephson constant (SI 2019 definition, exact)
-## `let k_cd`
+## `let K_cd`
 
 ```aevia
-let k_cd: Real[Luminosity*Time^3/(Length^2*Mass)]
+let K_cd: Real[Luminosity*Time^3/(Length^2*Mass)]
 ```
 
 luminous efficacy (SI 2019 definition, exact)
-## `let m_u`
+## `let M_u`
 
 ```aevia
-let m_u: Real[Mass/Amount]
+let M_u: Real[Mass/Amount]
 ```
 
 molar mass constant (SI 2019 definition, exact)
-## `let n_A`
+## `let N_A`
 
 ```aevia
-let n_A: Real[1/Amount]
+let N_A: Real[1/Amount]
 ```
 
 Avogadro constant (SI 2019 definition, exact)
-## `let phi_0`
+## `let Phi_0`
 
 ```aevia
-let phi_0: Real[Length^2*Mass/(Current*Time^2)]
+let Phi_0: Real[Length^2*Mass/(Current*Time^2)]
 ```
 
 magnetic flux quantum (SI 2019 definition, exact)
-## `let r`
+## `let R`
 
 ```aevia
-let r: Real[Length^2*Mass/(Amount*Temperature*Time^2)]
+let R: Real[Length^2*Mass/(Amount*Temperature*Time^2)]
 ```
 
 molar gas constant (SI 2019 definition, exact)
-## `let r_K`
+## `let R_K`
 
 ```aevia
-let r_K: Real[Length^2*Mass/(Current^2*Time^3)]
+let R_K: Real[Length^2*Mass/(Current^2*Time^3)]
 ```
 
 von Klitzing constant (SI 2019 definition, exact)
-## `let r_inf`
+## `let R_inf`
 
 ```aevia
-let r_inf: Real[1/Length]
+let R_inf: Real[1/Length]
 ```
 
 Rydberg constant (CODATA 2022, measured)
-## `let t_tp`
+## `let T_tp`
 
 ```aevia
-let t_tp: Real[Temperature]
+let T_tp: Real[Temperature]
 ```
 
 triple point of water (CGPM 1954, exact)
@@ -4441,10 +4441,10 @@ let m_p: Real[Mass]
 ```
 
 proton mass (CODATA 2022, measured)
-## `let m_u_2`
+## `let m_u`
 
 ```aevia
-let m_u_2: Real[Mass]
+let m_u: Real[Mass]
 ```
 
 atomic mass constant (CODATA 2022, measured)
@@ -4479,87 +4479,87 @@ Physical constants in geometrized units of general relativity: c = G = 1; mass a
 Use `module Example with units geometrized` to apply the same convention
 to your module's unit literals and dimension annotations.
 
-## `let f`
+## `let F`
 
 ```aevia
-let f: Real[Current*Time/Amount]
+let F: Real[Current*Time/Amount]
 ```
 
 Faraday constant (SI 2019 definition, exact)
-## `let g`
+## `let G`
 
 ```aevia
-let g: Real[Length^3/(Mass*Time^2)]
+let G: Real[Length^3/(Mass*Time^2)]
 ```
 
 Newtonian constant of gravitation (CODATA 2022, measured)
-## `let g_0`
+## `let G_0`
 
 ```aevia
-let g_0: Real[Current^2*Time^3/(Length^2*Mass)]
+let G_0: Real[Current^2*Time^3/(Length^2*Mass)]
 ```
 
 conductance quantum (SI 2019 definition, exact)
-## `let k_J`
+## `let K_J`
 
 ```aevia
-let k_J: Real[Current*Time^2/(Length^2*Mass)]
+let K_J: Real[Current*Time^2/(Length^2*Mass)]
 ```
 
 Josephson constant (SI 2019 definition, exact)
-## `let k_cd`
+## `let K_cd`
 
 ```aevia
-let k_cd: Real[Luminosity*Time^3/(Length^2*Mass)]
+let K_cd: Real[Luminosity*Time^3/(Length^2*Mass)]
 ```
 
 luminous efficacy (SI 2019 definition, exact)
-## `let m_u`
+## `let M_u`
 
 ```aevia
-let m_u: Real[Mass/Amount]
+let M_u: Real[Mass/Amount]
 ```
 
 molar mass constant (SI 2019 definition, exact)
-## `let n_A`
+## `let N_A`
 
 ```aevia
-let n_A: Real[1/Amount]
+let N_A: Real[1/Amount]
 ```
 
 Avogadro constant (SI 2019 definition, exact)
-## `let phi_0`
+## `let Phi_0`
 
 ```aevia
-let phi_0: Real[Length^2*Mass/(Current*Time^2)]
+let Phi_0: Real[Length^2*Mass/(Current*Time^2)]
 ```
 
 magnetic flux quantum (SI 2019 definition, exact)
-## `let r`
+## `let R`
 
 ```aevia
-let r: Real[Length^2*Mass/(Amount*Temperature*Time^2)]
+let R: Real[Length^2*Mass/(Amount*Temperature*Time^2)]
 ```
 
 molar gas constant (SI 2019 definition, exact)
-## `let r_K`
+## `let R_K`
 
 ```aevia
-let r_K: Real[Length^2*Mass/(Current^2*Time^3)]
+let R_K: Real[Length^2*Mass/(Current^2*Time^3)]
 ```
 
 von Klitzing constant (SI 2019 definition, exact)
-## `let r_inf`
+## `let R_inf`
 
 ```aevia
-let r_inf: Real[1/Length]
+let R_inf: Real[1/Length]
 ```
 
 Rydberg constant (CODATA 2022, measured)
-## `let t_tp`
+## `let T_tp`
 
 ```aevia
-let t_tp: Real[Temperature]
+let T_tp: Real[Temperature]
 ```
 
 triple point of water (CGPM 1954, exact)
@@ -4661,10 +4661,10 @@ let m_p: Real[Mass]
 ```
 
 proton mass (CODATA 2022, measured)
-## `let m_u_2`
+## `let m_u`
 
 ```aevia
-let m_u_2: Real[Mass]
+let m_u: Real[Mass]
 ```
 
 atomic mass constant (CODATA 2022, measured)
@@ -4700,87 +4700,87 @@ says whether the value is exact or measured.
 Use `import Units.Constants as C` to refer to the speed of light as
 `C.c` and the reduced Planck constant as `C.hbar`.
 
-## `let f`
+## `let F`
 
 ```aevia
-let f: Real[Current*Time/Amount]
+let F: Real[Current*Time/Amount]
 ```
 
 Faraday constant (SI 2019 definition, exact)
-## `let g`
+## `let G`
 
 ```aevia
-let g: Real[Length^3/(Mass*Time^2)]
+let G: Real[Length^3/(Mass*Time^2)]
 ```
 
 Newtonian constant of gravitation (CODATA 2022, measured)
-## `let g_0`
+## `let G_0`
 
 ```aevia
-let g_0: Real[Current^2*Time^3/(Length^2*Mass)]
+let G_0: Real[Current^2*Time^3/(Length^2*Mass)]
 ```
 
 conductance quantum (SI 2019 definition, exact)
-## `let k_J`
+## `let K_J`
 
 ```aevia
-let k_J: Real[Current*Time^2/(Length^2*Mass)]
+let K_J: Real[Current*Time^2/(Length^2*Mass)]
 ```
 
 Josephson constant (SI 2019 definition, exact)
-## `let k_cd`
+## `let K_cd`
 
 ```aevia
-let k_cd: Real[Luminosity*Time^3/(Length^2*Mass)]
+let K_cd: Real[Luminosity*Time^3/(Length^2*Mass)]
 ```
 
 luminous efficacy (SI 2019 definition, exact)
-## `let m_u`
+## `let M_u`
 
 ```aevia
-let m_u: Real[Mass/Amount]
+let M_u: Real[Mass/Amount]
 ```
 
 molar mass constant (SI 2019 definition, exact)
-## `let n_A`
+## `let N_A`
 
 ```aevia
-let n_A: Real[1/Amount]
+let N_A: Real[1/Amount]
 ```
 
 Avogadro constant (SI 2019 definition, exact)
-## `let phi_0`
+## `let Phi_0`
 
 ```aevia
-let phi_0: Real[Length^2*Mass/(Current*Time^2)]
+let Phi_0: Real[Length^2*Mass/(Current*Time^2)]
 ```
 
 magnetic flux quantum (SI 2019 definition, exact)
-## `let r`
+## `let R`
 
 ```aevia
-let r: Real[Length^2*Mass/(Amount*Temperature*Time^2)]
+let R: Real[Length^2*Mass/(Amount*Temperature*Time^2)]
 ```
 
 molar gas constant (SI 2019 definition, exact)
-## `let r_K`
+## `let R_K`
 
 ```aevia
-let r_K: Real[Length^2*Mass/(Current^2*Time^3)]
+let R_K: Real[Length^2*Mass/(Current^2*Time^3)]
 ```
 
 von Klitzing constant (SI 2019 definition, exact)
-## `let r_inf`
+## `let R_inf`
 
 ```aevia
-let r_inf: Real[1/Length]
+let R_inf: Real[1/Length]
 ```
 
 Rydberg constant (CODATA 2022, measured)
-## `let t_tp`
+## `let T_tp`
 
 ```aevia
-let t_tp: Real[Temperature]
+let T_tp: Real[Temperature]
 ```
 
 triple point of water (CGPM 1954, exact)
@@ -4882,10 +4882,10 @@ let m_p: Real[Mass]
 ```
 
 proton mass (CODATA 2022, measured)
-## `let m_u_2`
+## `let m_u`
 
 ```aevia
-let m_u_2: Real[Mass]
+let m_u: Real[Mass]
 ```
 
 atomic mass constant (CODATA 2022, measured)
