@@ -6145,7 +6145,21 @@ fn sum_range(
     };
     let concrete = match (integer(&lower_num), integer(&upper_num)) {
         | (Some(lower), Some(upper)) if upper < lower => {
-            return Ok(Value::Num(NumVal::int(BigInt::zero())));
+            let dim = apply_to_fresh(
+                interp,
+                "sum",
+                args,
+                span,
+                lower_num.dim.clone(),
+                CallbackForm::PreserveSyntax,
+            )
+            .map_or_else(
+                |_| Dim::one(),
+                |(_, applied)| crate::value::value_dim(&applied),
+            );
+            let mut zero = NumVal::int(BigInt::zero());
+            zero.dim = dim;
+            return Ok(Value::Num(zero));
         },
         | (Some(lower), Some(upper)) if upper.abs_diff(lower) < 10_000 => Some((lower, upper)),
         | _ => None,
@@ -6169,12 +6183,15 @@ fn sum_range(
         // form (`sum(1/k^2, 1, oo) = pi^2/6`) instead of looping.
         return symbolic_range("sum", interp, args, &lower_num, &upper_num, span);
     };
-    let mut total = Value::Num(NumVal::int(BigInt::zero()));
+    let mut total: Option<Value> = None;
     for step in lower..=upper {
         let term = interp.apply(function.clone(), vec![Value::int(step)], span)?;
-        total = interp.apply_binary("+", total, term, span)?;
+        total = Some(match total {
+            | None => term,
+            | Some(acc) => interp.apply_binary("+", acc, term, span)?,
+        });
     }
-    Ok(total)
+    Ok(total.unwrap_or_else(|| Value::Num(NumVal::int(BigInt::zero()))))
 }
 
 /// `sum`/`product` of `f(k)` for `k` from `lower` to `upper` by the kernel.

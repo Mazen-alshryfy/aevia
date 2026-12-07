@@ -764,3 +764,38 @@ let smaller = min(3, 5)
     };
     assert_eq!(smaller.to_f64().expect("float"), 3.0);
 }
+
+#[test]
+fn sum_range_preserves_summand_dimension_on_ast_and_ir() {
+    let program = r#"fn f(k: Real): Real[L] = k * 1 m
+fn main(): IO Unit = do
+    let s: Real[L] = sum(f, 1, 3)
+    println("{s}")
+    println("{to(m, s)}")
+    println("{value_in(m, s)}")
+    println("{s + 2 m}")
+    let empty: Real[L] = sum(f, 3, 1)
+    println("{empty}")
+    println("{to(m, empty)}")
+"#;
+    let compilation = compile("sum_range_dim.aev", program);
+    assert!(
+        !compilation.diagnostics.has_errors(),
+        "compile errors: {:?}",
+        compilation.diagnostics.items
+    );
+    let module = compilation.module.expect("compiled module");
+    for mode in [aevia_core::Mode::Ast, aevia_core::Mode::Ir] {
+        let mut interp = Interp::new(&compilation.checked)
+            .with_buffer()
+            .with_mode(mode);
+        let load = interp.load(&module);
+        assert!(!load.has_errors(), "load errors: {:?}", load.items);
+        interp.run_main().expect("main runs cleanly");
+        assert_eq!(
+            interp.captured(),
+            "6 m\n6 m\n6.0\n8 m\n0 m\n0 m\n",
+            "unexpected output for mode {mode:?}"
+        );
+    }
+}
